@@ -61,18 +61,6 @@
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nopanpeno&layout=compact&theme=tokyonight&title_color=36BCF7&hide_border=true" alt="Top languages" />
-
-</div>
-
-<br/>
-
----
-
 ## Contribution Snake
 
 <div align="center">
